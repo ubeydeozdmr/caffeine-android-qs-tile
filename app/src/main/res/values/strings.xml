@@ -1,0 +1,71 @@
+<resources>
+    <string name="app_name">Caffeine</string>
+    <string name="tile_label">Caffeine</string>
+    <string name="tile_subtitle_off">Off</string>
+    <string name="tile_subtitle_awake">Awake</string>
+    <string name="tile_subtitle_awake_dim">Awake · Dim</string>
+    <string name="tile_content_description_active">Caffeine is active, display stays awake</string>
+    <string name="tile_content_description_inactive">Caffeine is off, tap to keep screen awake</string>
+
+    <!-- Foreground notification -->
+    <string name="notification_channel_name">Display Awake Status</string>
+    <string name="notification_channel_description">Silent indicator shown while Caffeine is keeping your screen awake.</string>
+    <string name="notification_title_active">Caffeine is active</string>
+    <string name="notification_text_indefinite">Screen stays awake until you turn Caffeine off.</string>
+    <string name="notification_text_timeout">Screen stays awake for %1$d min or until turned off.</string>
+    <string name="notification_action_turn_off">Turn Off</string>
+
+    <!-- Main UI -->
+    <string name="hero_status_awake">DISPLAY AWAKE</string>
+    <string name="hero_status_asleep">SLEEP NORMAL</string>
+    <string name="hero_hint_tap_off">Tap cup or Quick Settings tile to release</string>
+    <string name="hero_hint_tap_on">Tap to keep screen awake indefinitely</string>
+    <string name="hero_timer_indefinite">Indefinite</string>
+    <string name="hero_timer_remaining">%1$s left</string>
+    <string name="hero_medallion_cd_active">Turn off Caffeine</string>
+    <string name="hero_medallion_cd_inactive">Turn on Caffeine to keep screen awake</string>
+
+    <!-- Quick Settings section -->
+    <string name="qs_section_title">Quick Settings Tile</string>
+    <string name="qs_section_subtitle">Control Caffeine from any app in one tap via the status bar shade.</string>
+    <string name="qs_add_button">Add to Quick Settings</string>
+    <string name="qs_added_badge">Tile Added</string>
+    <string name="qs_already_added_badge">Already in Quick Settings</string>
+    <string name="qs_manual_guide_title">How to add manually</string>
+    <string name="qs_manual_guide_steps">1. Swipe down twice from the top of your screen.\n2. Tap the pencil edit icon.\n3. Drag the Caffeine tile into your active tiles.</string>
+    <string name="qs_long_press_hint">Tip: Long-press the Caffeine tile anytime to open these preferences.</string>
+    <string name="qs_preview_label">Caffeine</string>
+
+    <!-- App Drawer visibility section -->
+    <string name="drawer_section_title">Tile-Only Mode</string>
+    <string name="drawer_hide_title">Hide from app drawer</string>
+    <string name="drawer_hide_subtitle_visible">Visible in your app drawer. Turn on to completely remove the icon from your launcher.</string>
+    <string name="drawer_hide_subtitle_hidden">Active — Caffeine stays out of your app drawer. Long-press the Quick Settings tile anytime to open these preferences.</string>
+    <string name="drawer_hide_confirm_title">Hide from app drawer?</string>
+    <string name="drawer_hide_confirm_body">Make sure the Caffeine Quick Settings tile is added first. You can always reopen this screen by long-pressing the Caffeine tile in Quick Settings.</string>
+    <string name="drawer_hide_confirm_action">Hide Icon</string>
+    <string name="drawer_hide_cancel_action">Cancel</string>
+
+    <!-- Notification permission banner -->
+    <string name="notif_banner_title">Silent status notification</string>
+    <string name="notif_banner_body">Optional: Allow notifications to see a quick Turn Off button in your shade while awake.</string>
+    <string name="notif_banner_action">Allow</string>
+
+    <!-- Battery & display safeguards section -->
+    <string name="safeguards_section_title">Battery &amp; Display</string>
+    <string name="safeguard_screen_off_title">Turn off on screen lock</string>
+    <string name="safeguard_screen_off_subtitle">Automatically release wake lock if you press the power button.</string>
+    <string name="safeguard_low_battery_title">Turn off on low battery</string>
+    <string name="safeguard_low_battery_subtitle">Stop keeping the screen awake when device battery runs low.</string>
+    <string name="safeguard_dim_mode_title">Dim display mode</string>
+    <string name="safeguard_dim_mode_subtitle">Allow the screen to dim while awake for extra battery efficiency.</string>
+    <string name="safeguard_timeout_title">Safety auto-off</string>
+    <string name="safeguard_timeout_subtitle">Default stays awake until you toggle it off again.</string>
+    <string name="timeout_until_off">Until off</string>
+    <string name="timeout_15m">15m</string>
+    <string name="timeout_30m">30m</string>
+    <string name="timeout_60m">1h</string>
+
+    <!-- Footer -->
+    <string name="footer_badges">Zero Ads · No Internet Permission · Battery Smart</string>
+</resources>

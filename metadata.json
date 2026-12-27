@@ -1,0 +1,6 @@
+{
+  "name": "Caffeine",
+  "description": "Lightweight Quick Settings tile that keeps your screen awake until toggled off, with zero ads, battery safeguards, and optional tile-only mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
